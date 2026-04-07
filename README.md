@@ -1,1 +1,0 @@
-# spectre-blacd.github.io
